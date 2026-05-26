@@ -1,0 +1,23 @@
+[
+  {
+    "user": "khc72smnd63",
+    "userName": "Prayag Kansara",
+    "items": [
+      {
+        "productId": "l6qeuvneu4b",
+        "name": "Coffee-Tini",
+        "price": 14.99,
+        "quantity": 1
+      }
+    ],
+    "totalPrice": 14.99,
+    "shippingAddress": {
+      "street": "56/5,type-3, gsecl colony",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "zip": "382041"
+    },
+    "status": "Pending",
+    "_id": "zlqvbxbwp0n"
+  }
+]

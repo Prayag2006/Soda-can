@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Coffee-Tini",
+    "description": "Coffee, cinnamon, and a vanilla twist. A smarter espresso martini for people who (sort of) have their life together. Packed with electrolytes and functional ingredients so you can skip the morning fog.",
+    "price": 14.99,
+    "stock": 119,
+    "category": "Coffee-Tini",
+    "ingredients": [
+      "Sodium & Magnesium",
+      "Prickly Pear",
+      "Organic Coffee Extracts",
+      "Vanilla Bean Essence"
+    ],
+    "nutrition": {
+      "abv": "5%",
+      "calories": 84,
+      "sugar": "2.8g"
+    },
+    "imageUrl": "coffee_tini",
+    "_id": "l6qeuvneu4b"
+  },
+  {
+    "name": "Blackberry Spritz",
+    "description": "A smarter spritz. Muted blackberry undertones, fresh herbal finish, and zero regrets. Features organic inulin to nourish your gut and prickly pear for hydration.",
+    "price": 14.99,
+    "stock": 85,
+    "category": "Blackberry Spritz",
+    "ingredients": [
+      "Inulin",
+      "Prickly Pear",
+      "Real Vodka",
+      "Blackberry Extract",
+      "Sparkling Water"
+    ],
+    "nutrition": {
+      "abv": "5%",
+      "calories": 84,
+      "sugar": "2.8g"
+    },
+    "imageUrl": "blackberry_spritz",
+    "_id": "f3c6l05eu4c"
+  },
+  {
+    "name": "Mystery Melon",
+    "description": "It's giving... suspense. A new flavor is stuck in traffic. Coming soon. Sign up to get notified when we drop the next main character.",
+    "price": 16.99,
+    "stock": 0,
+    "category": "Coming Soon",
+    "ingredients": [
+      "Mystery Roots",
+      "Melon Infusion",
+      "Organic Hydration Blend"
+    ],
+    "nutrition": {
+      "abv": "??%",
+      "calories": 0,
+      "sugar": "0.0g"
+    },
+    "imageUrl": "coming_soon",
+    "_id": "jmkxx8beu4c"
+  }
+]
